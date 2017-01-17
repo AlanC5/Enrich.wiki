@@ -1,5 +1,3 @@
-Technology Stack:
-
 - Django: A high-level Python Web framework that encourages rapid development and clean, pragmatic design.
 - SQLite: Decided to use SQLite because it is light-weight and suitable for a minimal viable product.
 - Google Maps API: Used for displaying the location on Google Maps of the after-school programs.
