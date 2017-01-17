@@ -1,0 +1,1 @@
+![Pie Chart of Issues Closed by Team Member](https://bitbucket.org/repo/zE9aKd/images/472515632-Screen%20Shot%202016-12-13%20at%201.03.56%20PM.png)
