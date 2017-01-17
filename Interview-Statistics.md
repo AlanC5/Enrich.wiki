@@ -1,0 +1,3 @@
+- 75% : Find out about programs through a friend/family referral
+- 20% : Find out about programs by passing by the center and seeing program sign
+- 5%  : Find out about programs from a Google search or advertisement
