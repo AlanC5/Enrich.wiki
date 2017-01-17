@@ -37,7 +37,7 @@ s and potentials.
 
 10. As a parent I want to post events I've heard of so other people can come to them, too.
 
-#Anthony
+#Anthony Shalagin
 
 1. As a user, I want to be able to search programs by their rating so that users can find worthwhile programs quickly.
 
