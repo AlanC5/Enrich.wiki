@@ -1,0 +1,1 @@
+![Enrich Technetium Statistics](https://bitbucket.org/repo/zE9aKd/images/2594085868-Screen%20Shot%202016-12-13%20at%201.08.19%20PM.png
