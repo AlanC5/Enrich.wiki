@@ -1,22 +1,6 @@
 Welcome to the Enrich wiki!
 
 
-#Wiki Index#
-* [Business Model Canvas]()
-* [Interview Stats]()
-* [Javelin Board]()
-* [Our Presentations]()
-* [Personas]()
-* [Tech Stack]()
-* [User Documentation]()
-* [User Feedback on MVP]()
-* [User Stories]()
-* [Wireframes]()
-* [Commits by Team Member]()
-* [Issues by Team Member]()
-* [Wiki Edits Screenshot]()
-* [Technetium Screenshot]()
-
 # Enrich #
 
 ## Purpose ##
